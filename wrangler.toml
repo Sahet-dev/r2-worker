@@ -1,0 +1,11 @@
+name = "my-r2-worker"
+type = "javascript"
+account_id = "03adb30754f9fe21df937cf86e7a56f3"
+workers_dev = true
+compatibility_date = "2025-08-03"
+
+[[r2_buckets]]
+binding = "R2_BUCKET"
+bucket_name = "english-vdeo"
+
+
